@@ -4,12 +4,14 @@ import "fmt"
 
 func VariablesDemo() {
 	var name string = "Ashik"
+	var fullName string = "Md nur alam siddik ashik"
 	age := 28
 	isDeveloper := true
 
 	fmt.Println("Name", name)
 	fmt.Println("Age", age)
 	fmt.Println("Developer", isDeveloper)
+	fmt.Println("Full Name", fullName)
 
 	var a string = "ashik"
 	var b int = 12
