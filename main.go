@@ -1,12 +1,7 @@
 package main
 
-import (
-	"fmt"
-	"go-practice/basics"
-)
+import "fmt"
 
 func main() {
-	fmt.Println("Go practice start")
-	//basics.VariablesDemo()
-	basics.ConstantsDemo()
+	fmt.Println("Hello, World!")
 }
